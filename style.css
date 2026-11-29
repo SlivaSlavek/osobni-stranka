@@ -204,5 +204,16 @@ html {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .navigation a {
+    border: 2px solid ButtonText;
+  }
+
+  .card {
+    border: 2px solid CanvasText;
+  }
+
+  *:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
 }
