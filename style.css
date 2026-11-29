@@ -9,7 +9,7 @@
 
 
 *:focus-visible{
-  outline: 2px;
+  outline: 2px solid var(--links-color);
   border-radius: 3px;
 }
 *{
@@ -53,6 +53,23 @@ img{
   background-color: var(--color-two);
 }
 
+.navigation {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navigation a {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  background-color: var(--color-two);
+  border: 1px solid var(--links-color);
+  border-radius: 8px;
+  text-decoration: none;
+}
 
 
 
@@ -60,15 +77,31 @@ img{
 
 
 @media (min-width: 40em) {
-  /* TODO */
+  .navigation {
+    flex-direction: row;
+  }
+
+  .navigation li {
+    flex: 1;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  .navigation {
+    gap: 20px;
+  }
+
+  .navigation a {
+    padding: 12px;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  .navigation {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
