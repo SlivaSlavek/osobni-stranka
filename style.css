@@ -217,3 +217,22 @@ html {
     outline-offset: 3px;
   }
 }
+
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --text-color: rgb(255, 255, 255);
+    --bg-color: rgb(0, 0, 0);
+    --color-two: rgb(25, 25, 25);
+    --links-color: rgb(180, 150, 255);
+    --h-color: rgb(230, 210, 255);
+  }
+
+  .card {
+    border: 2px solid var(--h-color);
+  }
+
+  a {
+    text-decoration: underline;
+  }
+}
