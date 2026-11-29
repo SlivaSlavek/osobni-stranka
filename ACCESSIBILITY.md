@@ -21,11 +21,12 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Stránka používá tmavé pozadí a světlé barvy textu. | Ano |
+| prefers-contrast: more | Odkazy jsou podtržené a okraje karet jsou výraznější. | Ano |
+| prefers-reduced-motion: reduce | Animace a přechody jsou vypnuté a rolování není plynulé. | Ano |
+| prefers-reduced-transparency: reduce | Pozadí karet používá plné barvy a případné rozostření je vypnuté. | Ano |
+| forced-colors: active | Okraje tlačítek a karet i zvýraznění fokusu jsou dobře viditelné. | Ano |
+| dark + contrast: more | Při současném zapnutí tmavého režimu a vyššího kontrastu jsou barvy výraznější a odkazy podtržené. | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
