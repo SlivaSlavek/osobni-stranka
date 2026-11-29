@@ -71,6 +71,36 @@ img{
   text-decoration: none;
 }
 
+a, .card {
+  transition: all 0.3s ease;
+}
+
+.navigation a:hover {
+  background-color: var(--links-color);
+  color: var(--bg-color);
+  transform: scale(1.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+a, .card {
+  transition: all 0.3s ease;
+}
+
+.navigation a:hover {
+  background-color: var(--links-color);
+  color: var(--bg-color);
+  transform: scale(1.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 
 
@@ -151,7 +181,14 @@ img{
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+    transform: none !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
