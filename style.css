@@ -106,6 +106,7 @@ html {
 
 
 
+
 @media (min-width: 40em) {
   .navigation {
     flex-direction: row;
@@ -192,7 +193,14 @@ html {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--color-two);
+    backdrop-filter: none;
+  }
+
+  * {
+    background-image: none;
+  }
 }
 
 @media (forced-colors: active) {
